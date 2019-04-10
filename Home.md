@@ -1,7 +1,6 @@
 
-<a href="google.com"><img src="https://github.com/dsnezhkov/SSHoRTy/wiki/images/logo.png" width="50%" align="left"></a>
+<a href="google.com"><img src="https://github.com/dsnezhkov/SSHoRTy/wiki/images/logo.png" width="30%" align="left"></a>
 
-Welcome to the SSHoRTy wiki!
 
 ## What is SSHoRTy?
 
