@@ -1,10 +1,1 @@
-blue, yellow, red. 
-
-<ul>
-  <li>Top level page
-    <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
-    </ul>
-  </li>
-</ul>
+Gets you from :large_blue_circle:  :large_red_circle:  without :cold_sweat:
