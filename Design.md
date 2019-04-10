@@ -1,7 +1,6 @@
 
 ### Diagram: Design
-
- [Design](pics/Design.png)
+[[/images/Design.png]]
 
 ### Diagram: Usage
- [Design](pics/SampleUsage.png)
+[[/images/SampleUsage.png]]
