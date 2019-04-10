@@ -1,5 +1,5 @@
 
-[[images/logo.png | width=50]]
+<img src="https://github.com/dsnezhkov/SSHoRTy/wiki/images.logo.png" width="100" height="100>
 Welcome to the SSHoRTy wiki!
 
 ## What is SSHoRTy?
