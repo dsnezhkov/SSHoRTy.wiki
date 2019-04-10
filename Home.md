@@ -1,5 +1,6 @@
 
 [[images/logo.png]]
+![](images/logo.png | width=100)
 Welcome to the SSHoRTy wiki!
 
 ## What is SSHoRTy?
