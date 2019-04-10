@@ -1,7 +1,7 @@
 
 ### Diagram: Design
 
- [Design](/pics/Design.png)
+ [Design](pics/Design.png)
 
 ### Diagram: Usage
- [Design](/pics/SampleUsage.png)
+ [Design](pics/SampleUsage.png)
