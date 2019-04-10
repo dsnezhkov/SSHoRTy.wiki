@@ -1,6 +1,5 @@
 
-[[images/logo.png | width=100]]
-![](images/logo.png | width=100)
+[[images/logo.png | width=50]]
 Welcome to the SSHoRTy wiki!
 
 ## What is SSHoRTy?
