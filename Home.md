@@ -1,5 +1,5 @@
 
-[[images/log.png]]
+[[images/logo]]
 Welcome to the SSHoRTy wiki!
 
 ## What is SSHoRTy?
