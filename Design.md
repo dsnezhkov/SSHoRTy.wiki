@@ -1,7 +1,7 @@
 # Architectue and Design
 
 ### Diagram: Design
-[[/images/Design.png]]
+[[/generated-images/Design.png]]
 
 ### Diagram: Usage
-[[/images/SampleUsage.png]]
+[[/generated-images/SampleUsage.png]]
