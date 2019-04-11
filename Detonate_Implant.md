@@ -24,4 +24,4 @@ Users on Blue networks need to launch the implant. The Implant build process des
 ## Assisted Detonation (daemon)
 An example of library or executable detonation is addressed in `call_implant_daemon.py` cradle.
 
-[![asciicast](https://asciinema.org/a/isBcH8NYKlh54HZe6R5KHXyJ0.svg)](https://asciinema.org/a/isBcH8NYKlh54HZe6R5KHXyJ0)
+[![asciicast](https://asciinema.org/a/nh3fz95Z9N2M6YMmb4bQxlKmO.svg)](https://asciinema.org/a/nh3fz95Z9N2M6YMmb4bQxlKmO)
