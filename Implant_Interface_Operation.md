@@ -35,5 +35,3 @@ ssh  -N -f -q  -L 127.0.0.1:1080:127.0.0.1:1080 root@167.99.88.24
 
 [![asciicast](https://asciinema.org/a/957pumL8VsTMWtb1rSNLDTcoj.svg)](https://asciinema.org/a/957pumL8VsTMWtb1rSNLDTcoj)
 
-
-<script id="asciicast-957pumL8VsTMWtb1rSNLDTcoj" src="https://asciinema.org/a/957pumL8VsTMWtb1rSNLDTcoj.js" async></script>

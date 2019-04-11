@@ -1,1 +1,5 @@
-Gets you from :large_blue_circle:  to :red_circle:  without :cold_sweat:
+Generate PDF verison: 
+```
+$ wikidoc.py /path/to/wkhtmltopdf /path/to/SSHoRTy.wiki/
+$ wkhtmltopdf wikidoc.html  wikidoc.pdf
+```
