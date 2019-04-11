@@ -1,7 +1,11 @@
-## Install 
-_Based on your build profile you can expect the following Deployment Plan_
+## Installation
+
+Installation of the implant support on backend infrastructure includes transfering and configuring cryptographic payload on the capturing Red host (or a Yellow hop), as well as creating system users as per `ImplantID` configuration directives.
 
 ### Install implant support (manual)
+
+Here are the manual steps the Implant build process generates during its run:
+
 ```
 ### PHASE II: Red Infra Prep Deployment Guidance ###
 ----------------------------------------------------
@@ -13,7 +17,9 @@ B.You will need to create user 4fa48c653682c3b04add14f434a3114 on SSH server whe
 C. You will need to stand up an WSS unwrap service on Yellow/Red side. Refer to scripts in infra directory or documentation.
 
 ```
-### Install implant support (automation)
+### Install implant support (automated)
+
+Some Red hosts can benefit from automated way of installing and configuring implant support. Here is how deployment automation frameworks (or RTO) can initiate such an install. Esentially, the install script and the `ImplantID` cryptographic package is transferred to the destination and installed as follows:
 
 `./install_implant.sh  /tmp/4fa48c653682c3b04add14f434a3114.tar.gz`
 

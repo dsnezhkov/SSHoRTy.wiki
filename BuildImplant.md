@@ -1,5 +1,9 @@
 ### Build Dropper and Create Keys
 
+Let's review what happens during implant generation. The process keyes off of the `ImplantID` parameter in the `build.config` file. A lot of things  like user names, folder structure and reporting works with the id. 
+
+An RTO may build the implant this way, and the build out put will look like the following:
+
 `$ ./tools/build.sh ./conf/build.profile `
 
 ```
@@ -37,7 +41,7 @@ Implant: chrome (6942380 bytes) Generated
 !!! Again, save it, or you will need to regenerate the implant.  !!!
 **********************************************
 ```
-The build process saves important information on agent properties and context into the file:
+The build process creates `ImplantID` specific key material and saves important information on agent properties and context into the file `<ImplantID>.build` which RTOs can use as a reference during the deployment and operation lifecycle of the implant. RTO can refer to the annotated sample `build.conf` implant profile for what these configuration stanzas mean. 
 
 ```
 -------------- START INFO--------------
@@ -83,7 +87,8 @@ The build process saves important information on agent properties and context in
 -------------- END INFO----------------
 ```
 
-Build script packages key material for infra deployment:
+Some key material is embedded in ecrypted format into the implant itself so that the implant is self-aware when it needs to communciate with the receiving severs. The build script also packages the key material used for infrastructure deployment putposes: 
+
 ```
 [*] Packaging 4fa48c653682c3b04add14f434a3114 for infrastructure deployment 
 ~/Code/go/src/sshpipe/out/4fa48c653682c3b04add14f434a3114 ~/Code/go/src/sshpipe
@@ -93,4 +98,6 @@ a ./4fa48c653682c3b04add14f434a3114.pub
 ~/Code/go/src/sshpipe
 
 ```
-_Based on your build profile you can expect the following Deployment Plan_
+Followed that the build script creates an _EXPLAIN PLAN_ for what a likely deployment would be based on the paramters provided in the `build.config` and what RTOs can expect during *detonation* and *operation* phases of the implant lifecycle. 
+  
+

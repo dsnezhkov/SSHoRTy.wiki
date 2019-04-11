@@ -1,3 +1,5 @@
+# Architectue and Design
+
 ### Diagram: Design
 [[/images/Design.png]]
 

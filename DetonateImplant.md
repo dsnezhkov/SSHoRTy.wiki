@@ -1,5 +1,7 @@
 ## Detonation
 
+Users on Blue networks need to launch the implant. The Implant build process describes how this can be done what to expect:
+
 ```
 ### PHASE III: Blue Detonation and Connect back ###
 ---------------------------------------------------
