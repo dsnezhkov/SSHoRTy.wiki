@@ -47,3 +47,5 @@ drwx------ 2 4fa48c653682c3b04add14f434a3114 root 4096 Apr  5 05:52 /tmp//4fa48c
 /opt/sshorty/tools
 [!!!] If not embedding PK into implant, host armored PK: /tmp//4fa48c653682c3b04add14f434a3114/.ssh/4fa48c653682c3b04add14f434a3114.bpk
 ```
+
+[![asciicast](https://asciinema.org/a/UbMi4JcBZnjO905xpDYwFI5sh.svg)](https://asciinema.org/a/UbMi4JcBZnjO905xpDYwFI5sh)

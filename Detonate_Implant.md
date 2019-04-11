@@ -18,3 +18,5 @@ Users on Blue networks need to launch the implant. The Implant build process des
         - SOCKS 1080 port used for proxying Red traffic over the channel to the implant to exit on Blue network
 
 ```
+
+[![asciicast](https://asciinema.org/a/isBcH8NYKlh54HZe6R5KHXyJ0.svg)](https://asciinema.org/a/isBcH8NYKlh54HZe6R5KHXyJ0)

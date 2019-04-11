@@ -99,5 +99,6 @@ a ./4fa48c653682c3b04add14f434a3114.pub
 
 ```
 Followed that the build script creates an _EXPLAIN PLAN_ for what a likely deployment would be based on the paramters provided in the `build.config` and what RTOs can expect during *detonation* and *operation* phases of the implant lifecycle. 
-  
+ 
+ [![asciicast](https://asciinema.org/a/KWa6lgmR2mCrZc3vWJQ1ij0up.svg)](https://asciinema.org/a/KWa6lgmR2mCrZc3vWJQ1ij0up)
 
