@@ -137,9 +137,9 @@ _Translation_: I could not find an implant I liked for egress comms for Red Team
    - Be able to pierce HTTP/S [authenticating] proxies on the way out
    - Be able to mimic HTTP/S traffic by being wrapped in Websockets. 
    - Be able to be cut for a specific environment with backend support
-   - *Be progrressive*: Do not care what C2 you use to connect from RTO side to the Implant tunnel.
+   - *Be progressive*: Do not care what C2 you use to connect from RTO side to the Implant tunnel.
    - Open up SOCKS on launch of reverse tunnel. Use your Red browser to exit on Blue side
-   - Be flexible in deployment. Achieve anti-attribution, and terminate SSH and Web unwraps at different randezvous
+   - Be flexible in deployment. Achieve anti-attribution, and terminate SSH and Web unwraps at different rendezvous
    - Deploy in one file. No time for Blue to fiddle with ssh parameters.
     
 
