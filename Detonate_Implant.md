@@ -1,9 +1,11 @@
 ## Detonation
 
-Users on Blue networks need to launch the implant. The Implant build process describes how this can be done what to expect:
+Users on Blue networks need to launch the implant. The Implant build process describes how this can be done and what to expect:
+
+## Manual Detonation
 
 ```
-### PHASE III: Blue Detonation and Connect back ###
+### phase iii: blue detonation and connect back ###
 ---------------------------------------------------
 
 
@@ -18,5 +20,8 @@ Users on Blue networks need to launch the implant. The Implant build process des
         - SOCKS 1080 port used for proxying Red traffic over the channel to the implant to exit on Blue network
 
 ```
+
+## Assisted Detonation (daemon)
+An example of library or executable detonation is addressed in `call_implant_daemon.py` cradle.
 
 [![asciicast](https://asciinema.org/a/isBcH8NYKlh54HZe6R5KHXyJ0.svg)](https://asciinema.org/a/isBcH8NYKlh54HZe6R5KHXyJ0)

@@ -1,6 +1,8 @@
 ### Build Dropper and Create Keys
 
-Let's review what happens during implant generation. The process keyes off of the `ImplantID` parameter in the `build.config` file. A lot of things  like user names, folder structure and reporting works with the id. 
+The implant can be build as either an executable or a shared library which can be loaded in a cradle (or LD_PRELOADED with something like [Zombieant](https://github.com/dsnezhkov/zombieant)) 
+
+The process of implant generation keys off of the `ImplantID` parameter in the `build.config` file. A lot of things  like user names, folder structure and reporting works with the id. 
 
 An RTO may build the implant this way, and the build out put will look like the following:
 
