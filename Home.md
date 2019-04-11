@@ -16,9 +16,9 @@ WIKIDOC CONFIG -->
 <html>
  <head>
   <STYLE type='text/css'>
-	html { font-family: Verdana, Geneva, sans-serif; font-size: 13px; }
+	html { font-family: Verdana, Geneva, sans-serif; font-size: 14px; }
 	.covertitle { padding-top: 40%; text-align: right; font-size: 40px; }
-	.generated { font-size: 12px; }
+	.generated { font-size: 14px; }
 
 	table { border-collapse: collapse;  margin: 1em auto 1em auto; width: 90%; border: 1px solid #ccc; }
 	tr td:first-child { border-right: 1px solid #ccc; width: 2.5cm !important;  }
@@ -152,4 +152,10 @@ See how to
  - Install Implant in Operational Environment
  - Detonate Implant 
  - RTO Operations Guide
- 
+
+---
+> Generate PDF verison: 
+  ```
+  $ wikidoc.py /path/to/wkhtmltopdf /path/to/SSHoRTy.wiki/
+  $ wkhtmltopdf wikidoc.html  wikidoc.pdf
+  ```
