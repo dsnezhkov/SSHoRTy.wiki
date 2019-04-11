@@ -1,9 +1,7 @@
 # Architectue and Design
 
 ### Diagram: Design
-[[https://github.com/dsnezhkov/SSHoRTy/wiki/generated-images/Design.png]]
-
-[![Design](https://github.com/dsnezhkov/SSHoRTy/wiki/generated-images/Design.png])](https://github.com/dsnezhkov/SSHoRTy/wiki/generated-images/Design.png])
+[[https://github.com/dsnezhkov/SSHoRTy/blob/master/generated-images/Design.png]]
 
 ### Diagram: Usage
-[[/generated-images/SampleUsage.png]]
+[[https://github.com/dsnezhkov/SSHoRTy/blob/master/generated-images/SampleUsage.png]]
