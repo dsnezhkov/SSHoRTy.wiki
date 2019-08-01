@@ -6,3 +6,7 @@
 ### Diagram: Usage
 [[images/SampleUsage.png]]
 
+### Diagram: Detection
+[[images/Detection.png]]
+
+
