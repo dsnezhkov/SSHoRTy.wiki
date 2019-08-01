@@ -11,3 +11,12 @@ To follw the same methodlogy of building *progressive* connections RTOs can buil
 Ref: [Webssh](https://github.com/huashengdun/webssh)
 
 
+```$xslt
+root@proxy:~# /usr/bin/htpasswd  /etc/squid/passwords  companyuser
+New password:
+Re-type new password:
+Updating password for user companyuser
+root@proxy:~# /usr/bin/htpasswd -v  /etc/squid/passwords  companyuser
+Enter password:
+Password for user companyuser correct.
+```
